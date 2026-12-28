@@ -241,7 +241,7 @@ function renderPlan(M){currentDay=M||currentDay;const A=DAYS.find(M=>M.id===curr
 </dialog>
 <script>(()=>{const t=document.getElementById("art-map-dialog"),e=t.querySelector(".art-map-scroll"),n=e.querySelector(".art-map-stage");let r,i,s,c=1;function resize(t,n=e.clientWidth/2,r=e.clientHeight/2){const s=c,l=Math.min(4,Math.max(1,t));if(s===l)return;const o=(e.scrollLeft+n)*l/s-n,a=(e.scrollTop+r-i.offsetTop)*l/s;c=l,i.style.width=100*c+"%",e.scrollLeft=o,e.scrollTop=a+i.offsetTop-r}function pinch(t){if(2!==t.touches.length)return;t.preventDefault();const n=function touchDistance(t){return Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY)}(t.touches);if(!s)return void(s={distance:n,zoom:c});const r=e.getBoundingClientRect(),[i,l]=Array.from(t.touches);resize(s.zoom*n/Math.max(1,s.distance),(i.clientX+l.clientX)/2-r.left,(i.clientY+l.clientY)/2-r.top)}document.addEventListener("click",s=>{const l=s.target.closest("[data-art-map]");if(!l)return;if(t.open)return;r=l;const o=l.dataset.artMap,a=t.querySelector("[data-art-hires]"),h={"VENUE-01":"https://xrgmkfl.shrz.in/","VENUE-02":"https://aw61erx.shrz.in/","VENUE-03":"https://03uwpix.shrz.in/","VENUE-04":"https://nbwf2bo.shrz.in/","VENUE-05":"https://67yii5g.shrz.in/","VENUE-06":"https://gu2leay.shrz.in/","VENUE-07":"https://70o2299.shrz.in/","VENUE-08":"https://56xjrcc.shrz.in/"}[o];h?a.href=h:a.removeAttribute("href"),a.hidden=!h,t.setAttribute("aria-label",ART[o].title),n.innerHTML=artImage(o),i=n.firstElementChild,c=1,i.style.width="100%",v8Popups.show(t,e),e.scrollLeft=e.scrollTop=0}),t.addEventListener("close",()=>{n.replaceChildren(),s=null,r?.isConnected&&r.focus({preventScroll:!0}),v8Popups.close(t)}),t.querySelector("[data-art-minus]").addEventListener("click",()=>resize(c/1.5)),t.querySelector("[data-art-plus]").addEventListener("click",()=>resize(1.5*c)),e.addEventListener("touchstart",pinch,{passive:!1}),e.addEventListener("touchmove",pinch,{passive:!1}),e.addEventListener("touchend",()=>{s=null}),e.addEventListener("touchcancel",()=>{s=null})})();</script>
 
-<script id="v34-ja">(()=>{const n="ドライバーの方へ|致司機\nここまでお願いします。|請載我到這裡\n東急ステイ福岡天神、春吉 3-21-24|東急Stay福岡天神，春吉 3-21-24\n東急ステイ福岡天神|東急Stay福岡天神\n福岡県福岡市中央区春吉3-21-24|福岡縣福岡市中央區春吉3-21-24\n福岡県糟屋郡粕屋町大字酒殿字老ノ木192-1|福岡縣糟屋郡粕屋町大字酒殿字老之木192-1\n福岡県福岡市博多区那珂6-23-1|福岡縣福岡市博多區那珂6-23-1\n福岡県福岡市博多区大字青木739|福岡縣福岡市博多區大字青木739\n福岡県太宰府市宰府4丁目7-1|福岡縣太宰府市宰府4丁目7-1\n太宰府天満宮|太宰府天滿宮\n松月乗船場（柳川観光開発株式会社）|松月乘船處（柳川觀光開發）\nうなぎ料理 若松屋|鰻魚料理 若松屋\n西鉄柳川駅|西鐵柳川站\n福岡県柳川市三橋町高畑329|福岡縣柳川市三橋町高畑329\n福岡県柳川市沖端町26|福岡縣柳川市沖端町26\n福岡県柳川市三橋町下百町46-2|福岡縣柳川市三橋町下百町46-2\n警察を呼んでください|請叫警察\n福岡市立急患診療センター｜福岡市早良区百道浜1-6-9|福岡市立急診中心｜福岡市早良區百道濱1-6-9\n福岡市立急患診療センター|福岡市立急診中心\n福岡市早良区百道浜1-6-9|福岡市早良區百道濱1-6-9\n西鉄天神高速バスターミナル|西鐵天神高速巴士總站\n福岡空港国内線ターミナル南|福岡機場國內線航廈南\n国内線ターミナル南|國內線航廈南\n福岡空港国際線ターミナル|福岡機場國際線航廈\n福岡空港 国際線ターミナル|福岡機場國際線航廈\n福岡空港国際線の売店|福岡機場國際線航廈商店\n福岡空港駅|福岡機場站\n天神駅|天神站\n川端口改札|川端口剪票閘門\n西戸崎|西戶崎\n由布院駅前の食堂（站前餐館）|由布院站前餐館\n由布院駅前の食堂|由布院站前餐館\nホテル周辺のコンビニ（便利店）|飯店附近便利商店\nホテル周辺のコンビニ|飯店附近便利商店\n博多駅の惣菜店（熟食外帶）|博多站熟食店\n博多駅の惣菜店|博多站熟食店\nアンパンマン＆ペコズキッチン|麵包超人與Peko廚房\nペコズキッチン|Peko廚房\n福岡アンパンマンこどもミュージアムインモール|福岡麵包超人兒童博物館\n福岡アンパンマンこどもミュージアムinモール|福岡麵包超人兒童博物館\n福岡アンパンマンこどもミュージアム|福岡麵包超人兒童博物館\nアンパンマンこどもミュージアム|麵包超人兒童博物館\nおでむかえひろば|迎賓廣場\n柳瀬陸劇場|柳瀨陸劇場\nグリル大宮|大宮西餐館\nアミュプラザ博多|AMU PLAZA 博多商場\nくうてん|博多站餐飲樓層\nふりかけ|拌飯香鬆\nもつ鍋おおやま・牛腸鍋|\nもつ鍋おおやま 牛腸鍋|\nもつ鍋おおやま|大山牛腸鍋\n博多リバレイン|博多Riverain商場\n博多マルイ|博多丸井百貨\nポケモンセンターフクオカ|寶可夢中心福岡店\nポケモンセンター|寶可夢中心\nみどりの窓口|JR售票窗口\n特急ゆふいんの森|由布院之森特急列車\nゆふいんの森|由布院之森\n特急ゆふ|由布特急列車\nゆふ|由布\n陽だまり食堂|向陽食堂\nJA 陽だまり直賣所|JA 向陽直賣所\n陽だまり|向陽\nJAおおいた|JA大分\n湯の坪街道|湯之坪街道\n由布院の貓屋敷|由布院貓屋\n由布院の猫屋敷|由布院貓屋\n由布院ミルヒ|由布院Milch甜點店\nミルヒ|Milch甜點店\nとり天|雞肉天婦羅\nだんご汁|麵疙瘩湯\nかさの家・梅ヶ枝餅|笠之家・梅枝餅\nかさの家梅餅|笠之家梅枝餅\nかさの家|笠之家\n梅ヶ枝餅|梅枝餅\n天山・太宰府ぷりん|天山・太宰府布丁\n太宰府ぷりん|太宰府布丁\n伊都きんぐ・草莓甜點|伊都King草莓甜點\n伊都きんぐ草莓甜點|伊都King草莓甜點\n伊都きんぐ|伊都King草莓甜點店\nあまおう|甘王草莓\n紀ノ國屋|紀之國屋超市\nかしわ屋源次郎 ソラリアプラザ店|源次郎雞料理專賣店（SOLARIA PLAZA 分店）\nかしわ屋源次郎|源次郎雞料理專賣店\nソラリアプラザ|SOLARIA PLAZA商場\n水炊き定食|雞肉鍋套餐\nロイヤルホスト 天神西通り店|Royal Host 天神西通店\nロイヤルホスト天神西通り店|Royal Host 天神西通店\nロイヤルホスト 天神西通り|Royal Host 天神西通店\nロイヤルホスト|Royal Host 家庭餐廳\nRoyal Host 天神西通り|Royal Host 天神西通店\n天神西通り|天神西通\nクロスロードふくおか|福岡縣觀光網站\nイオンモール福岡 レストラン街|AEON MALL 福岡餐廳街\nイオンモール福岡|AEON MALL 福岡購物中心\nフードフォレスト|Food Forest 美食街\nレストラン街|餐廳街\nトイザらス・ベビーザらス|玩具反斗城與嬰兒反斗城\nトイザらス|玩具反斗城\nベビーザらス|嬰兒反斗城\nベビーダイニング|嬰幼兒用餐區\n舞鶴公園 二の丸|舞鶴公園二之丸\n二の丸|二之丸\n休日|週末及假日\n見頃|最佳觀賞期\n多聞櫓|城牆上的長形防禦建築\n海の中道海浜公園・動物の森|海之中道海濱公園・動物之森\n海の中道海浜公園|海之中道海濱公園\n動物の森|動物之森\n海ノ中道駅|海之中道站\n海の中道駅|海之中道站\n海ノ中道站|海之中道站\n海ノ中道|海之中道\nマリンワールド海の中道|Marine World 海之中道水族館\nマリンワールド|Marine World 水族館\nレイリー|Reilly 水族館餐廳\nワンダーシャトル|Wonder Shuttle 公園餐廳\nちびっこ廣場|幼兒遊戲廣場\nふわんポリン|彈跳遊具\nららぽーと福岡|LaLaport 福岡購物中心\nうまや|Umaya 餐廳\n福岡おもちゃ美術館|福岡玩具美術館\nキッザニア福岡|KidZania 福岡兒童職業體驗館\nオーバルパーク|Oval Park 廣場\nモール棟|商場棟\nキッズメニュー|兒童餐\nチャイルドシートあり|備有兒童座椅\nルクルパーク|Lucle Park 遊戲區\n赤ちゃん本舗|阿卡將本舖（嬰幼兒用品）\n通りもん|博多通饅頭\n治一郎・バウムクーヘン|治一郎年輪蛋糕\nバウムクーヘン|年輪蛋糕\n茅乃舎・だし|茅乃舍高湯\n茅乃舎だし|茅乃舍高湯\n白いご飯はありますか（有白飯嗎）|\nソースは別にできますか（醬汁可分開嗎）|\n卵はしっかり火を通してください（蛋請全熟）|\nもつ鍋おおやま|大山牛腸鍋\n福岡城跡|福岡城遺址\n福岡空港・國際線航廈|福岡機場國際線航廈\nB-speak|蛋糕捲專賣店\nMilch|由布院甜點店\nKäseKuchen|杯裝起司蛋糕\nFloral Village|由布院英式小鎮\nMurasaki Sports|運動用品店\nReilly|水族館餐廳\nWonder Shuttle|海濱公園餐廳\nP-roll|鮮奶油蛋糕捲\n鬼瓦最中|鬼瓦造型夾餡米餅\n最中|夾餡米餅\npetit main|童裝品牌\nアミュプラザ博多 9F|博多 AMU PLAZA 9 樓\nイオンモール福岡 2F|AEON MALL 福岡 2 樓\nMurasaki Sports（先問庫存）|運動用品店".split("\n").map(n=>n.split("|")),e=new Map(n),t=new RegExp(n.map(([n])=>n).sort((n,e)=>e.length-n.length).map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"g"),a="#tab-home,#tab-plan,#tab-highlights,#tab-list,#guide-dialog",o="svg,.art-map,#art-map-dialog,script,style,textarea,input,[contenteditable],.v34-ja,.v34-zh,.pf-ja,.v36-unit,.v40-unit",l=new WeakSet;function span(n,e,t){const a=document.createElement("span");return a.className=n,a.lang=t,a.textContent=e,a}const v38New=new Set(["B-speak", "Milch", "KäseKuchen", "Floral Village", "Murasaki Sports", "Reilly", "Wonder Shuttle", "P-roll", "鬼瓦最中", "最中", "petit main", "アミュプラザ博多 9F", "イオンモール福岡 2F", "Murasaki Sports（先問庫存）"]);function translate(n){const a=n.parentElement,o=n.data,l=[...o.matchAll(t)].filter(n=>!v38New.has(n[0])||!a.closest(".rt-list,.rt-leg,[data-art-map]"));if(!l.some(n=>e.get(n[0])))return;const s=a.closest(".guide-card")?.firstElementChild?.textContent.trim().startsWith("ドライバーの方へ"),i=a.closest('[lang="ja"]'),c=a.closest("h2,h3,h4,.guide-jp,.check-item .ct,.art-caption,.guide-meal-name"),r=s&&(a.matches("h3")||i)||i||c,d=[...new Set(l.map(n=>e.get(n[0])).filter(Boolean))];if(r){const n=c||a,e=i?.nextElementSibling,t=i?e?.classList.contains("v34-zh-line")?e:null:[...n.children].find(n=>n.classList.contains("v34-zh-line")),o=d.filter(n=>!t?.textContent.includes(n)).join("；");if(!o)return;if(t)t.textContent+="；"+o;else{const e=span("v34-zh v34-zh-line",o,"zh-Hant");i?i.after(e):n.append(e)}return}const p=document.createDocumentFragment();let m=0;for(const n of l){const t=e.get(n[0]);if(!t)continue;const a=n.index+n[0].length;p.append(o.slice(m,n.index), ...((v38New.has(n[0]))?[document.createElement("wbr")]:[]),span("v34-ja",n[0],v38New.has(n[0])&&/^[A-Za-z]/.test(n[0])?"en":"ja")),p.append(document.createElement("wbr"),span("v34-zh","（"+t+"）","zh-Hant")),m=a}p.append(o.slice(m)),n.replaceWith(p)}function localize(){for(const n of document.querySelectorAll(a)){const e=document.createTreeWalker(n,NodeFilter.SHOW_TEXT),t=[];for(;e.nextNode();){const n=e.currentNode;l.has(n)||!n.parentElement||n.parentElement.closest(o)||t.push(n)}for(const n of t)n.parentElement?.closest(o)||(l.add(n),translate(n))}}window.v34Localize=localize;let s=!1;new MutationObserver(n=>{n.some(n=>1===n.target.nodeType&&!n.target.closest(o)&&(n.target.closest(a)||[...n.addedNodes].some(n=>1===n.nodeType&&n.matches(a))))&&(s||(s=!0,queueMicrotask(()=>{s=!1,localize()})))}).observe(document.body,{childList:!0,subtree:!0}),localize()})();</script>
+<script id="v34-ja">(()=>{const n="ドライバーの方へ|致司機\nここまでお願いします。|請載我到這裡\n東急ステイ福岡天神、春吉 3-21-24|東急Stay福岡天神，春吉 3-21-24\n東急ステイ福岡天神|東急Stay福岡天神\n福岡県福岡市中央区春吉3-21-24|福岡縣福岡市中央區春吉3-21-24\n福岡県糟屋郡粕屋町大字酒殿字老ノ木192-1|福岡縣糟屋郡粕屋町大字酒殿字老之木192-1\n福岡県福岡市博多区那珂6-23-1|福岡縣福岡市博多區那珂6-23-1\n福岡県福岡市博多区大字青木739|福岡縣福岡市博多區大字青木739\n福岡県太宰府市宰府4丁目7-1|福岡縣太宰府市宰府4丁目7-1\n太宰府天満宮|太宰府天滿宮\n松月乗船場（柳川観光開発株式会社）|松月乘船處（柳川觀光開發）\nうなぎ料理 若松屋|鰻魚料理 若松屋\n西鉄柳川駅|西鐵柳川站\n福岡県柳川市三橋町高畑329|福岡縣柳川市三橋町高畑329\n福岡県柳川市沖端町26|福岡縣柳川市沖端町26\n福岡県柳川市三橋町下百町46-2|福岡縣柳川市三橋町下百町46-2\n警察を呼んでください|請叫警察\n福岡市立急患診療センター｜福岡市早良区百道浜1-6-9|福岡市立急診中心｜福岡市早良區百道濱1-6-9\n福岡市立急患診療センター|福岡市立急診中心\n福岡市早良区百道浜1-6-9|福岡市早良區百道濱1-6-9\n西鉄天神高速バスターミナル|西鐵天神高速巴士總站\n福岡空港国内線ターミナル南|福岡機場國內線航廈南\n国内線ターミナル南|國內線航廈南\n福岡空港国際線ターミナル|福岡機場國際線航廈\n福岡空港 国際線ターミナル|福岡機場國際線航廈\n福岡空港国際線の売店|福岡機場國際線航廈商店\n福岡空港駅|福岡機場站\n天神駅|天神站\n川端口改札|川端口剪票閘門\n西戸崎|西戶崎\n由布院駅前の食堂（站前餐館）|由布院站前餐館\n由布院駅前の食堂|由布院站前餐館\nホテル周辺のコンビニ（便利店）|飯店附近便利商店\nホテル周辺のコンビニ|飯店附近便利商店\n博多駅の惣菜店（熟食外帶）|博多站熟食店\n博多駅の惣菜店|博多站熟食店\nアンパンマン＆ペコズキッチン|麵包超人與Peko廚房\nペコズキッチン|Peko廚房\n福岡アンパンマンこどもミュージアムインモール|福岡麵包超人兒童博物館\n福岡アンパンマンこどもミュージアムinモール|福岡麵包超人兒童博物館\n福岡アンパンマンこどもミュージアム|福岡麵包超人兒童博物館\nアンパンマンこどもミュージアム|麵包超人兒童博物館\nおでむかえひろば|迎賓廣場\n柳瀬陸劇場|柳瀨陸劇場\nグリル大宮|大宮西餐館\nアミュプラザ博多|AMU PLAZA 博多商場\nくうてん|博多站餐飲樓層\nふりかけ|拌飯香鬆\nもつ鍋おおやま・牛腸鍋|\nもつ鍋おおやま 牛腸鍋|\nもつ鍋おおやま|大山牛腸鍋\n博多リバレイン|博多Riverain商場\n博多マルイ|博多丸井百貨\nポケモンセンターフクオカ|寶可夢中心福岡店\nポケモンセンター|寶可夢中心\nみどりの窓口|JR售票窗口\n特急ゆふいんの森|由布院之森特急列車\nゆふいんの森|由布院之森\n特急ゆふ|由布特急列車\nゆふ|由布\n陽だまり食堂|向陽食堂\nJA 陽だまり直賣所|JA 向陽直賣所\n陽だまり|向陽\nJAおおいた|JA大分\n湯の坪街道|湯之坪街道\n由布院の貓屋敷|由布院貓屋\n由布院の猫屋敷|由布院貓屋\n由布院ミルヒ|由布院Milch甜點店\nミルヒ|Milch甜點店\nとり天|雞肉天婦羅\nだんご汁|麵疙瘩湯\nかさの家・梅ヶ枝餅|笠之家・梅枝餅\nかさの家梅餅|笠之家梅枝餅\nかさの家|笠之家\n梅ヶ枝餅|梅枝餅\n天山・太宰府ぷりん|天山・太宰府布丁\n太宰府ぷりん|太宰府布丁\n伊都きんぐ・草莓甜點|伊都King草莓甜點\n伊都きんぐ草莓甜點|伊都King草莓甜點\n伊都きんぐ|伊都King草莓甜點店\nあまおう|甘王草莓\n紀ノ國屋|紀之國屋超市\nかしわ屋源次郎 ソラリアプラザ店|源次郎雞料理專賣店（SOLARIA PLAZA 分店）\nかしわ屋源次郎|源次郎雞料理專賣店\nソラリアプラザ|SOLARIA PLAZA商場\n水炊き定食|雞肉鍋套餐\nロイヤルホスト 天神西通り店|Royal Host 天神西通店\nロイヤルホスト天神西通り店|Royal Host 天神西通店\nロイヤルホスト 天神西通り|Royal Host 天神西通店\nロイヤルホスト|Royal Host 家庭餐廳\nRoyal Host 天神西通り|Royal Host 天神西通店\n天神西通り|天神西通\nクロスロードふくおか|福岡縣觀光網站\nイオンモール福岡 レストラン街|AEON MALL 福岡餐廳街\nイオンモール福岡|AEON MALL 福岡購物中心\nフードフォレスト|Food Forest 美食街\nレストラン街|餐廳街\nトイザらス・ベビーザらス|玩具反斗城與嬰兒反斗城\nトイザらス|玩具反斗城\nベビーザらス|嬰兒反斗城\nベビーダイニング|嬰幼兒用餐區\n舞鶴公園 二の丸|舞鶴公園二之丸\n二の丸|二之丸\n休日|週末及假日\n見頃|最佳觀賞期\n多聞櫓|城牆上的長形防禦建築\n海の中道海浜公園・動物の森|海之中道海濱公園・動物之森\n海の中道海浜公園|海之中道海濱公園\n動物の森|動物之森\n海ノ中道駅|海之中道站\n海の中道駅|海之中道站\n海ノ中道站|海之中道站\n海ノ中道|海之中道\nマリンワールド海の中道|Marine World 海之中道水族館\nマリンワールド|Marine World 水族館\nレイリー|Reilly 水族館餐廳\nワンダーシャトル|Wonder Shuttle 公園餐廳\nちびっこ廣場|幼兒遊戲廣場\nふわんポリン|彈跳遊具\nららぽーと福岡|LaLaport 福岡購物中心\nうまや|Umaya 餐廳\n福岡おもちゃ美術館|福岡玩具美術館\nキッザニア福岡|KidZania 福岡兒童職業體驗館\nオーバルパーク|Oval Park 廣場\nモール棟|商場棟\nキッズメニュー|兒童餐\nチャイルドシートあり|備有兒童座椅\nルクルパーク|Lucle Park 遊戲區\n赤ちゃん本舗|阿卡將本舖（嬰幼兒用品）\n通りもん|博多通饅頭\n治一郎・バウムクーヘン|治一郎年輪蛋糕\nバウムクーヘン|年輪蛋糕\n茅乃舎・だし|茅乃舍高湯\n茅乃舎だし|茅乃舍高湯\n白いご飯はありますか（有白飯嗎）|\nソースは別にできますか（醬汁可分開嗎）|\n卵はしっかり火を通してください（蛋請全熟）|\nもつ鍋おおやま|大山牛腸鍋\n福岡城跡|福岡城遺址\n福岡空港・國際線航廈|福岡機場國際線航廈\nB-speak|蛋糕捲專賣店\nMilch|由布院甜點店\nKäseKuchen|杯裝起司蛋糕\nFloral Village|由布院英式小鎮\nMurasaki Sports|運動用品店\nReilly|水族館餐廳\nWonder Shuttle|海濱公園餐廳\nP-roll|鮮奶油蛋糕捲\n鬼瓦最中|鬼瓦造型夾餡米餅\n最中|夾餡米餅\npetit main|童裝品牌\nアミュプラザ博多 9F|博多 AMU PLAZA 9 樓\nイオンモール福岡 2F|AEON MALL 福岡 2 樓\nMurasaki Sports（先問庫存）|運動用品店".split("\n").map(n=>n.split("|")),e=new Map(n),t=new RegExp(n.map(([n])=>n).sort((n,e)=>e.length-n.length).map(n=>n.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|"),"g"),a="#tab-home,#tab-plan,#tab-highlights,#tab-list,#guide-dialog",o="svg,.art-map,#art-map-dialog,script,style,textarea,input,[contenteditable],.v34-ja,.v34-zh,.pf-ja,.v36-unit,.v40-unit,.pocket-card",l=new WeakSet;function span(n,e,t){const a=document.createElement("span");return a.className=n,a.lang=t,a.textContent=e,a}const v38New=new Set(["B-speak", "Milch", "KäseKuchen", "Floral Village", "Murasaki Sports", "Reilly", "Wonder Shuttle", "P-roll", "鬼瓦最中", "最中", "petit main", "アミュプラザ博多 9F", "イオンモール福岡 2F", "Murasaki Sports（先問庫存）"]);function translate(n){const a=n.parentElement,o=n.data,l=[...o.matchAll(t)].filter(n=>!v38New.has(n[0])||!a.closest(".rt-list,.rt-leg,[data-art-map]"));if(!l.some(n=>e.get(n[0])))return;const s=a.closest(".guide-card")?.firstElementChild?.textContent.trim().startsWith("ドライバーの方へ"),i=a.closest('[lang="ja"]'),c=a.closest("h2,h3,h4,.guide-jp,.check-item .ct,.art-caption,.guide-meal-name"),r=s&&(a.matches("h3")||i)||i||c,d=[...new Set(l.map(n=>e.get(n[0])).filter(Boolean))];if(r){const n=c||a,e=i?.nextElementSibling,t=i?e?.classList.contains("v34-zh-line")?e:null:[...n.children].find(n=>n.classList.contains("v34-zh-line")),o=d.filter(n=>!t?.textContent.includes(n)).join("；");if(!o)return;if(t)t.textContent+="；"+o;else{const e=span("v34-zh v34-zh-line",o,"zh-Hant");i?i.after(e):n.append(e)}return}const p=document.createDocumentFragment();let m=0;for(const n of l){const t=e.get(n[0]);if(!t)continue;const a=n.index+n[0].length;p.append(o.slice(m,n.index), ...((v38New.has(n[0]))?[document.createElement("wbr")]:[]),span("v34-ja",n[0],v38New.has(n[0])&&/^[A-Za-z]/.test(n[0])?"en":"ja")),p.append(document.createElement("wbr"),span("v34-zh","（"+t+"）","zh-Hant")),m=a}p.append(o.slice(m)),n.replaceWith(p)}function localize(){for(const n of document.querySelectorAll(a)){const e=document.createTreeWalker(n,NodeFilter.SHOW_TEXT),t=[];for(;e.nextNode();){const n=e.currentNode;l.has(n)||!n.parentElement||n.parentElement.closest(o)||t.push(n)}for(const n of t)n.parentElement?.closest(o)||(l.add(n),translate(n))}}window.v34Localize=localize;let s=!1;new MutationObserver(n=>{n.some(n=>1===n.target.nodeType&&!n.target.closest(o)&&(n.target.closest(a)||[...n.addedNodes].some(n=>1===n.nodeType&&n.matches(a))))&&(s||(s=!0,queueMicrotask(()=>{s=!1,localize()})))}).observe(document.body,{childList:!0,subtree:!0}),localize()})();</script>
 
 <script id="v34-fit">(()=>{const e=new WeakSet;function atomize(t){if(!e.has(t)){e.add(t),t.classList.add("v34-fit");for(const e of[...t.children])(e.matches(".hd-name,.hd-name-sub")&&!e.children.length||e.matches("span")&&e.children.length&&[...e.children].every(e=>e.matches(".hd-name,.hd-name-sub")))&&e.replaceWith(document.createTextNode(e.textContent));t.normalize();for(const e of[...t.childNodes]){if(e.nodeType!==Node.TEXT_NODE||!e.data.trim())continue;const t=e.data.split(/(?=[→➜›]|[（(])/u),n=document.createDocumentFragment();for(const[e,o]of t.entries()){if(!o)continue;e&&n.append(document.createElement("wbr"));const t=document.createElement("span");t.className="v34-atom",t.textContent=o,n.append(t)}e.replaceWith(n)}}}function fit(e,t){e.classList.remove("v34-fit-pass"),e.style.removeProperty("font-size");const n=parseFloat(getComputedStyle(e).fontSize);if(!(n>0&&t>0))return;e.classList.add("v34-fit-pass");const o=[...e.children].filter(e=>!e.matches(".v34-zh-line")),width=()=>Math.max(e.scrollWidth-t,...o.filter(e=>e.getClientRects().length).map(n=>n.getBoundingClientRect().right-e.getBoundingClientRect().left-t));for(let t=n;t>12&&width()>1;)t=Math.max(12,t-.5),e.style.setProperty("font-size",t+"px","important");e.classList.toggle("v34-fit-pass",width()<=1)}let t=0;function run(){t=0;for(const e of document.querySelectorAll(".rt-seg-row")){if(!e.clientWidth)continue;e.classList.remove("v34-route-wide");const t=e.querySelector(".rt-mode"),n=e.querySelector(".rt-od");(t&&t.scrollWidth>t.clientWidth+1||n&&n.scrollWidth>n.clientWidth+1)&&e.classList.add("v34-route-wide")}for(const e of document.querySelectorAll("details.guide-meals > summary > .v34-food-label")){if(!e.clientWidth)continue;e.removeAttribute("data-v34b-wrap"),e.style.removeProperty("font-size");const t=document.createRange();t.selectNodeContents(e);const fits=()=>t.getBoundingClientRect().width<=e.clientWidth+.25;for(let t=16;!fits()&&t>12;)t=Math.max(12,t-.25),e.style.fontSize=t+"px";fits()||e.setAttribute("data-v34b-wrap","")}}const kick=()=>{t||(t=requestAnimationFrame(run))};new MutationObserver(kick).observe(document.body,{childList:!0,subtree:!0}),document.addEventListener("toggle",kick,!0),window.addEventListener("resize",kick,{passive:!0}),document.fonts.ready.then(kick),kick()})();</script>
 <style id="v35-type">/* v35: apply outlines only to large image-overlaid titles. */
@@ -1514,5 +1514,1286 @@ html body#style09:is(#style09) figure.art-figure{padding:8px!important;}
 html body#style09:is(#style09) figure.art-figure > img{margin:-8px -8px 0!important; width:calc(100% + 16px)!important; max-width:none!important;}
 html body#style09:is(#style09) figure.art-figure > figcaption{margin-left:-4px!important; margin-right:-4px!important; margin-bottom:-4px!important;}
 </style>
+
+<style id="pocket-options-css">
+/* ===== BIL-149 口袋名單資料庫＋前端分面篩選（#09 日系溫暖手帳風） ===== */
+html body#style09 details.pocket-drawer {
+  margin: 10px 0 !important;
+  scroll-margin-top: 76px;
+  padding: 0 10px !important;
+  box-sizing: border-box;
+  border: 1.5px solid #D9C3A8 !important;
+  border-radius: 12px !important;
+  background: #FFFDF8 !important;
+  box-shadow: 0 2px 0 #EFE3D0 !important;
+  overflow: visible !important;
+  font-family: "Source Sans 3", "Noto Sans TC", "Noto Sans CJK TC", sans-serif !important;
+}
+html body#style09 details.pocket-drawer > summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 46px;
+  box-sizing: border-box;
+  padding: 10px 10px !important;
+  color: #3E2D20 !important;
+  font-weight: 800;
+  font-size: 14.5px;
+  line-height: 1.35;
+  border-radius: 10px;
+}
+html body#style09 details.pocket-drawer > summary::-webkit-details-marker { display: none; }
+html body#style09 details.pocket-drawer > summary::after { content: none !important; display: none !important; }
+html body#style09 details.pocket-drawer > summary .pocket-sum-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: #3E2D20 !important;
+}
+html body#style09 details.pocket-drawer > summary .pocket-sum-count {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #FBE0D4;
+  color: #7A381D;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+html body#style09 details.pocket-drawer > summary .pocket-sum-arr {
+  flex: 0 0 auto;
+  color: #8A4526 !important;
+  font-size: 14px;
+  font-weight: 800;
+}
+html body#style09 details.pocket-drawer > summary .pocket-sum-arr::before { content: "▾"; }
+html body#style09 details.pocket-drawer[open] > summary .pocket-sum-arr::before { content: "▴"; }
+html body#style09 details.pocket-drawer[open] > summary {
+  border-bottom: 1px solid #EFE3D0;
+  border-radius: 10px 10px 0 0;
+}
+html body#style09 .pocket-drawer-body {
+  padding: 12px 2px 14px !important;
+  box-sizing: border-box;
+}
+
+/* 美食＆採買分頁：全趟口袋名單外框 */
+html body#style09 section.pocket-food-section {
+  margin: 8px 0 16px !important;
+  padding: 14px 12px 14px !important;
+  border: 1.5px solid #D9C3A8 !important;
+  border-radius: 14px !important;
+  background: #FFFDF8 !important;
+  box-shadow: 0 2px 0 #EFE3D0 !important;
+  box-sizing: border-box;
+  font-family: "Source Sans 3", "Noto Sans TC", "Noto Sans CJK TC", sans-serif !important;
+}
+html body#style09 .pocket-food-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+html body#style09 .pocket-food-head h2 {
+  margin: 0 !important;
+  font-size: 17.5px !important;
+  font-weight: 800 !important;
+  color: #3E2D20 !important;
+  line-height: 1.3 !important;
+}
+html body#style09 .pocket-food-sub {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #66503D;
+  white-space: nowrap;
+}
+
+/* 精簡下拉篩選列：每日 2 欄、全趟 3 欄（手機 360/390 不擠爆） */
+html body#style09 .pocket-filters {
+  display: grid;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+html body#style09 .pocket-filters.cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+html body#style09 .pocket-filters.cols-3 {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr) minmax(0, 1fr);
+}
+@media (max-width: 400px) {
+  html body#style09 .pocket-filters.cols-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  html body#style09 .pocket-filters.cols-3 .pocket-select-wrap:first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* 配合 v42-hayday-dropdown-js 自訂下拉（#09 手帳風＋外框內距 ≥ 10px） */
+html body#style09 .pocket-select-wrap {
+  position: relative;
+  min-width: 0;
+}
+html body#style09 .pocket-select-wrap select.v42-native {
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: 1px !important;
+  height: 1px !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+}
+html body#style09 .pocket-select-wrap select:not(.v42-native) {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 10px;
+  border: 1px solid #DECBB7;
+  border-radius: 10px;
+  background: #FAF6EE;
+  color: #3E2D20;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+}
+html body#style09 .pocket-select-wrap .v42-dd {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  font-family: "Source Sans 3", "Noto Sans TC", "Noto Sans CJK TC", sans-serif !important;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-btn {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 40px !important;
+  height: auto;
+  margin: 0;
+  padding: 8px 10px !important;
+  border-radius: 10px !important;
+  background: #FAF6EE !important;
+  color: #3E2D20 !important;
+  border: 1px solid #D9C3A8 !important;
+  box-shadow: 0 2px 0 #EFE3D0 !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+}
+html body#style09 .pocket-select-wrap .v42-dd.open .v42-dd-btn {
+  border-color: #A84E2D !important;
+  background: #FFFDF8 !important;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-btn:focus-visible {
+  outline: 2px solid #A84E2D !important;
+  outline-offset: 2px;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-ph {
+  white-space: nowrap;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-arrow {
+  flex: 0 0 auto;
+  width: 0;
+  height: 0;
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 6px solid #7A381D;
+  transition: transform .15s;
+}
+html body#style09 .pocket-select-wrap .v42-dd.open .v42-dd-arrow {
+  transform: rotate(180deg);
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-list {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 4px);
+  z-index: 60;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 6px !important;
+  list-style: none;
+  background: #FFFDF8 !important;
+  border: 1.5px solid #D9C3A8 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 8px 20px rgba(62, 45, 32, .16) !important;
+  max-height: min(55vh, 320px);
+  overflow-y: auto;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-list[hidden] { display: none !important; }
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-opt {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 40px !important;
+  margin: 0;
+  padding: 8px 10px !important;
+  border: 0 !important;
+  border-bottom: 1px solid #EFE3D0 !important;
+  border-radius: 8px !important;
+  background: transparent !important;
+  color: #3E2D20 !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  line-height: 1.35;
+  text-align: left;
+  cursor: pointer;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-opt:last-child { border-bottom: 0 !important; }
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-opt.cur {
+  background: #FBE0D4 !important;
+  color: #7A381D !important;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-check {
+  flex: 0 0 auto;
+  width: 16px;
+  text-align: center;
+  color: #7A381D !important;
+  font-weight: 900;
+  visibility: hidden;
+}
+html body#style09 .pocket-select-wrap .v42-dd .v42-dd-opt.cur .v42-dd-check { visibility: visible; }
+
+/* 篩選結果統計條 */
+html body#style09 .pocket-status {
+  margin: 0 0 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #66503D;
+  line-height: 1.4;
+}
+
+/* 單張卡片：3 行全寬極簡排版（外框左右內距 12px、上下內距 10px） */
+html body#style09 .pocket-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+html body#style09 .pocket-card {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 12px !important;
+  border: 1px solid #DECBB7 !important;
+  border-radius: 12px !important;
+  background: #FAF6EE !important;
+  color: #3E2D20 !important;
+}
+
+/* 第 1 行：店名＋嚴選標章 */
+html body#style09 .pocket-row1 {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+html body#style09 .pocket-name {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 800;
+  color: #3E2D20;
+  line-height: 1.35;
+}
+html body#style09 .pocket-name-zh {
+  display: inline;
+  color: #3E2D20;
+}
+html body#style09 .pocket-name-jp {
+  display: block;
+  margin-top: 1px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #66503D;
+  line-height: 1.3;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+html body#style09 .pocket-badge {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border: 0;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+html body#style09 .pocket-badge.strict {
+  background: #FFF0BE;
+  color: #5C3D0E;
+}
+html body#style09 .pocket-badge.pocket {
+  background: #E6EFE1;
+  color: #2B4C2B;
+}
+
+/* 第 2 行：類型｜繞路｜排隊＋最多 2 個標籤 */
+html body#style09 .pocket-row2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 8px;
+  margin-bottom: 7px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #574130;
+  line-height: 1.35;
+}
+html body#style09 .pocket-meta {
+  white-space: nowrap;
+  color: #574130;
+}
+html body#style09 .pocket-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: #E6EFE1;
+  color: #284728;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+html body#style09 .pocket-zone-chip {
+  display: inline-block;
+  padding: 2px 8px;
+  border: 0;
+  border-radius: 6px;
+  background: #E6F0F6;
+  color: #25465B;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+/* 第 3 行：一句賣點提醒＋44px 導航按鈕 */
+html body#style09 .pocket-row3 {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+}
+html body#style09 .pocket-note {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #3E2D20;
+  line-height: 1.48;
+}
+html body#style09 a.pocket-nav-btn {
+  flex: 0 0 auto;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px !important;
+  min-width: 68px;
+  box-sizing: border-box;
+  padding: 10px 14px !important;
+  border: 0 !important;
+  border-radius: 10px !important;
+  background: #A84E2D !important;
+  color: #FFFFFF !important;
+  font-size: 13.5px !important;
+  font-weight: 800 !important;
+  line-height: 1.2;
+  text-decoration: none !important;
+  white-space: nowrap;
+  box-shadow: 0 2px 0 #7A381D;
+}
+html body#style09:is(#style09) :is(#tab-plan, #tab-list) a.pocket-nav-btn.pocket-nav-btn,
+html body#style09:is(#style09) :is(#tab-plan, #tab-list) a.pocket-nav-btn.pocket-nav-btn *,
+html body#style09:is(#style09) :is(#tab-plan, #tab-list) a.pocket-nav-btn.pocket-nav-btn::after {
+  color: #FFFFFF !important;
+}
+html body#style09 a.pocket-nav-btn:hover,
+html body#style09 a.pocket-nav-btn:focus-visible {
+  background: #8A3D21 !important;
+  color: #FFFFFF !important;
+}
+
+/* 展開更多按鈕 */
+html body#style09 button.pocket-more-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px !important;
+  margin-top: 10px;
+  padding: 10px 14px !important;
+  box-sizing: border-box;
+  border: 1.5px solid #C96846 !important;
+  border-radius: 10px !important;
+  background: #FBE0D4 !important;
+  color: #5E2812 !important;
+  font-family: inherit;
+  font-size: 13.5px !important;
+  font-weight: 800 !important;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+html body#style09 .pocket-empty {
+  padding: 12px 14px !important;
+  border: 1px dashed #D9C3A8 !important;
+  border-radius: 10px;
+  background: #FAF6EE;
+  color: #574130;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+html body#style09 .pocket-footnote {
+  margin: 10px 2px 0 !important;
+  font-size: 12px !important;
+  font-weight: 600;
+  color: #66503D !important;
+  line-height: 1.45;
+}
+</style>
+<script id="pocket-options-js">
+(function(){
+'use strict';
+
+var POCKET_VERIFIED_AT = '2026-12-28';
+
+var POCKET_ZONES = {
+  hakata:  'D2 博多・中洲川端',
+  yufuin:  'D3 由布院',
+  dazaifu: 'D4 太宰府・柳川',
+  ohori:   'D5 大濠公園・福岡城',
+  tenjin:  '天神飯店周邊',
+  lalaport:'D7 LaLaport'
+};
+
+// 對應 index.html 實際 DAYS[].id（注意：2/27 太宰府是 d5，2/28 大濠公園是 d4）
+var DAY_TO_ZONES = {
+  d1: ['tenjin'],
+  d2: ['hakata', 'tenjin'],
+  d3: ['yufuin'],
+  d5: ['dazaifu', 'tenjin'],
+  d4: ['ohori', 'tenjin'],
+  d7: ['lalaport']
+};
+
+var POCKET_OPTIONS_DB = [
+  {
+    name: '迷你可頌 MIGNON 博多站店｜ミニヨン 博多駅店',
+    zone: 'hakata',
+    tier: 'strict',
+    type: '小吃',
+    detour: '同動線+2分',
+    queue: '短排<15分',
+    tags: ['可外帶', '雨天室內'],
+    note: '秤重原味／巧克力／地瓜迷你可頌，7:00–23:00 年中無休；不收信用卡，備現金或交通卡。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%83%9F%E3%83%8B%E3%83%A8%E3%83%B3%20%E5%8D%9A%E5%A4%9A%E9%A7%85%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E5%8D%9A%E5%A4%9A%E9%A7%85%E4%B8%AD%E5%A4%AE%E8%A1%971-1'
+  },
+  {
+    name: '鈴懸本店｜博多 鈴懸本店',
+    zone: 'hakata',
+    tier: 'strict',
+    type: '順路帶',
+    detour: '順路+2分',
+    queue: '短排<15分',
+    tags: ['可外帶', '雨天室內'],
+    note: '鈴乃最中、〇餅與季節草莓大福，9:00–19:00 可刷卡；只外帶不進茶舗，麻糬剪小塊給恬恬。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%20%E9%88%B4%E6%87%B8%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E4%B8%8A%E5%B7%9D%E7%AB%AF%E7%94%BA12-20'
+  },
+  {
+    name: '石村萬盛堂本店｜石村萬盛堂 本店',
+    zone: 'hakata',
+    tier: 'strict',
+    type: '順路帶',
+    detour: '繞路+6–8分',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '本店限定「つるのこのこ」現做棉花糖冰淇淋，10:00–19:00（第3個週三休）可刷卡；棉花糖黏口小口吃。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E7%9F%B3%E6%9D%91%E8%90%AC%E7%9B%9B%E5%A0%82%20%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E5%8D%9A%E5%A4%9A%E5%8C%BA%E9%A0%88%E5%B4%8E%E7%94%BA2-1'
+  },
+  {
+    name: '米飛兔森林廚房＆麵包店｜みっふぃー森のきっちん＆べーかりー湯布院店',
+    zone: 'yufuin',
+    tier: 'strict',
+    type: '小吃',
+    detour: '同動線',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '米飛兔造型麵包與雞天三明治，冬季 17:00 關、可刷卡；熱門款下午易售完，建議去程先買。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%81%BF%E3%81%A3%E3%81%B5%E3%81%83%E3%83%BC%E6%A3%AE%E3%81%AE%E3%81%8D%E3%81%A3%E3%81%A1%E3%82%93%EF%BC%86%E3%81%B9%E3%83%BC%E3%81%8B%E3%82%8A%E3%83%BC%20%E6%B9%AF%E5%B8%83%E9%99%A2%E5%BA%97'
+  },
+  {
+    name: '中津炸雞吉吾湯布院店｜中津からあげ専門店吉吾湯布院店',
+    zone: 'yufuin',
+    tier: 'strict',
+    type: '小吃',
+    detour: '同動線',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '元祖現炸多汁炸雞，11:00–16:00 提早打烊且只收現金；避開柚子胡椒口味，剪小塊給恬恬。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E6%B4%A5%E3%81%8B%E3%82%89%E3%81%82%E3%81%92%E5%B0%82%E9%96%80%E5%BA%97%E5%90%89%E5%90%BE%20%E6%B9%AF%E5%B8%83%E9%99%A2%E5%BA%97'
+  },
+  {
+    name: '星巴克太宰府表參道店｜スターバックス太宰府天満宮表参道店',
+    zone: 'dazaifu',
+    tier: 'strict',
+    type: '景點',
+    detour: '同動線',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '隈研吾木組地標建築＋外帶咖啡牛奶，週六 8:00–20:00 可刷卡；座位不保證，以拍照外帶為主。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%20%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE%E8%A1%A8%E5%8F%82%E9%81%93%E5%BA%97'
+  },
+  {
+    name: '&LOCALS 大濠公園｜アンドローカルズ 大濠公園',
+    zone: 'ohori',
+    tier: 'strict',
+    type: '正餐',
+    detour: '同動線',
+    queue: '需排30分',
+    tags: ['推車可', '可外帶', '雨天室內'],
+    note: '八女茶與高湯玉子燒御膳湖景茶屋（無咖啡），週一休、不可訂位；週日 12–15 點尖峰建議外帶，避開芥末三明治。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%82%A2%E3%83%B3%E3%83%89%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%82%BA%20%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%921-9'
+  },
+  {
+    name: 'REC 咖啡天神南店｜REC COFFEE 天神南店',
+    zone: 'tenjin',
+    tier: 'strict',
+    type: '小吃',
+    detour: '飯店步行2分',
+    queue: '短排<15分',
+    tags: ['推車可', '可外帶', '雨天室內'],
+    note: '冠軍咖啡、布丁與巴斯克蛋糕，有兒童 Babyccino 與蜜柑汁；開至 22:00–23:00、可刷卡。',
+    maps_url: 'https://www.google.co.jp/maps/place/REC+COFFEE+%E5%A4%A9%E7%A5%9E%E5%8D%97%E5%BA%97/data=!4m7!3m6!1s0x354191abace04fd7:0x8944a5fd21e506fc!8m2!3d33.5889504!4d130.404123!16s%2Fg%2F11jl208q46!19'
+  },
+  {
+    name: 'Manu 咖啡春吉店｜manucoffee 春吉店',
+    zone: 'tenjin',
+    tier: 'strict',
+    type: '小吃',
+    detour: '飯店步行5分',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: 'Manu 拿鐵與濃厚起司蛋糕，9:00–24:00 無定休可刷卡；僅 18 席，適合晚餐後外帶回飯店。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=manucoffee%20%E6%98%A5%E5%90%89%E5%BA%97%20%E7%A6%8F%E5%B2%A1%E7%9C%8C%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E6%B8%A1%E8%BE%BA%E9%80%9A3-11-2'
+  },
+  {
+    name: '櫛田神社｜櫛田神社',
+    zone: 'hakata',
+    tier: 'strict',
+    type: '景點',
+    detour: '順路+5分（博多リバレイン南行經川端通商店街，續搭櫛田神社前站往博多）',
+    queue: '免排',
+    tags: ['推車可'],
+    note: '13米高飾山笠全年展示，境內平坦；參拜4:00–22:00、社務所9:00–17:00無休，御守備現金。',
+    maps_url: 'https://www.google.com/maps/place/%D0%9A%D1%83%D1%81%D0%B8%D0%B4%D0%B0+%D0%94%D0%B7%D0%B8%D0%BD%D0%B4%D0%B7%D1%8F/@33.5950213,130.4099778,17.38z/data=!4m6!3m5!1s0x354191eaaa536a57:0xa1896c7e84458da4!8m2!3d33.5929546!4d130.4104589!16s%2Fm%2F0ds2_4l?entry=tts&g_ep=EgoyMDI2MDIyMy4wIPu8ASoASAFQAw%3D%3D&skid=06e231c2-30f7-4eaa-8653-01cc7704ec5d'
+  },
+  {
+    name: '牧之烏龍麵博多巴士總站店｜牧のうどん 博多バスターミナル店',
+    zone: 'hakata',
+    tier: 'strict',
+    type: '正餐',
+    detour: '同動線（博多站博多口旁博多バスターミナルB1）',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '軟麵可選、幼兒好入口，牛蒡天婦羅＋雞肉飯；10:00–23:00不定休，只收現金食券。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E7%89%A7%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93%20%E5%8D%9A%E5%A4%9A%E3%83%90%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '燕之杜廣場｜つばめの杜ひろば',
+    zone: 'hakata',
+    tier: 'pocket',
+    type: '景點',
+    detour: '順路+3分（博多站JR博多シティ內搭電梯上RF）',
+    queue: '免排',
+    tags: ['推車可'],
+    note: '免費屋上庭園看列車進出＋三輪車；10:00–22:00、荒天閉鎖，小火車已停駛勿期待。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%81%A4%E3%81%B0%E3%82%81%E3%81%AE%E6%9D%9C%E3%81%B2%E3%82%8D%E3%81%B0%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '喜水丸KITTE博多9樓店｜博多の大衆料理 喜水丸 KITTE博多9F',
+    zone: 'hakata',
+    tier: 'pocket',
+    type: '正餐',
+    detour: '同動線（博多站直結KITTE博多9F）',
+    queue: '需排30分',
+    tags: ['雨天室內'],
+    note: '水炊鍋清淡適合幼兒分食，有兒童椅；11:00–23:00、依KITTE休館，可刷卡，避午尖峰。',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%81%AE%E5%A4%A7%E8%A1%86%E6%96%99%E7%90%86%20%E5%96%9C%E6%B0%B4%E4%B8%B8%20KITTE%E5%8D%9A%E5%A4%9A9F%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '川端通商店街｜川端通商店街',
+    zone: 'hakata',
+    tier: 'pocket',
+    type: '順路帶',
+    detour: '同動線（博多リバレイン往櫛田神社途中拱廊）',
+    queue: '免排',
+    tags: ['推車可', '雨天室內'],
+    note: '約400米有頂拱廊，老店與伴手禮順路逛；各店營業時間不同，週四白天前往較穩。',
+    maps_url: 'https://www.google.co.jp/maps/place/%E5%B7%9D%E7%AB%AF%E9%80%9A%E5%95%86%E5%BA%97%E8%A1%97/@33.593537,130.4057674,17z/data=!3m2!4b1!5s0x35419194d7db436f:0xd5d79a486ae03762!4m6!3m5!1s0x354191eb4d562889:0x7cb17c65cc4038a8!8m2!3d33.593537!4d130.4083423!16s%2Fg%2F1232v3r2?entry=tts&g_ep=EgoyMDI1MTAxNC4wIPu8ASoASAFQAw%3D%3D&skid=bdb1188e-228a-4565-844c-ff8574c52933'
+  },
+  {
+    name: '鞠智銅鑼燒咖啡｜由布院 鞠智 cucuchi',
+    zone: 'yufuin',
+    tier: 'strict',
+    type: '小吃',
+    detour: '同動線（湯之坪主街）',
+    queue: '短排<15分',
+    tags: ['可外帶', '雨天室內'],
+    note: '現烤銅鑼燒與栗子蒙布朗銅鑼燒；週五10:00–17:00、年中無休，可刷卡',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E7%94%B1%E5%B8%83%E9%99%A2%20%E9%9E%A0%E6%99%BA%20cucuchi%20%E6%B9%AF%E5%B8%83%E9%99%A2'
+  },
+  {
+    name: '抹茶冰淇淋 telato｜抹茶ジェラート専門店 telato',
+    zone: 'yufuin',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '同動線（由布院站步行3分）',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '抹茶濃度1–5倍可選，恬恬選低濃度或草莓；10:30–16:30、不定休，只收現金',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E6%8A%B9%E8%8C%B6%E3%82%B8%E3%82%A7%E3%83%A9%E3%83%BC%E3%83%88%E5%B0%82%E9%96%80%E5%BA%97%20telato%20%E6%B9%AF%E5%B8%83%E9%99%A2'
+  },
+  {
+    name: '橡子之森吉卜力商店｜どんぐりの森 湯布院店',
+    zone: 'yufuin',
+    tier: 'pocket',
+    type: '順路帶',
+    detour: '同動線（湯之坪主街）',
+    queue: '短排<15分',
+    tags: ['雨天室內'],
+    note: '龍貓門口拍照＋吉卜力周邊；週五10:00–17:00、年中無休，拍照點可能小排',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%81%A9%E3%82%93%E3%81%90%E3%82%8A%E3%81%AE%E6%A3%AE%20%E6%B9%AF%E5%B8%83%E9%99%A2%E5%BA%97%20%E6%B9%AF%E5%B8%83%E9%99%A2'
+  },
+  {
+    name: '金賞可樂餅2號店｜湯布院金賞コロッケ 2号店',
+    zone: 'yufuin',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '同動線（湯之坪主街）',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '現炸金賞可樂餅與雞天；冬季週五9:00–17:30、不定休，不可刷卡備現金',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E6%B9%AF%E5%B8%83%E9%99%A2%E9%87%91%E8%B3%9E%E3%82%B3%E3%83%AD%E3%83%83%E3%82%B1%202%E5%8F%B7%E5%BA%97%20%E6%B9%AF%E5%B8%83%E9%99%A2'
+  },
+  {
+    name: '花麹菊家布丁銅鑼燒｜御菓子司 花麹菊家',
+    zone: 'yufuin',
+    tier: 'pocket',
+    type: '順路帶',
+    detour: '同動線（湯の坪横丁）',
+    queue: '免排',
+    tags: ['可外帶'],
+    note: '招牌ぷりんどら布丁銅鑼燒；10:00–17:00、不定休，可刷卡',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E5%BE%A1%E8%8F%93%E5%AD%90%E5%8F%B8%20%E8%8A%B1%E9%BA%B9%E8%8F%8A%E5%AE%B6%20%E6%B9%AF%E5%B8%83%E9%99%A2'
+  },
+  {
+    name: '宰府烏龍麵｜さいふうどん 木村製麺所',
+    zone: 'dazaifu',
+    tier: 'strict',
+    type: '正餐',
+    detour: '順路+2分（參道巷內）',
+    queue: '需排30分',
+    tags: ['雨天室內'],
+    note: '全粒粉烏龍麵＋現炸天婦羅，幼兒好入口；週六11:00–15:30、週二休，售完即止',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%81%95%E3%81%84%E3%81%B5%E3%81%86%E3%81%A9%E3%82%93%20%E6%9C%A8%E6%9D%91%E8%A3%BD%E9%BA%BA%E6%89%80%20%E5%A4%AA%E5%AE%B0%E5%BA%9C'
+  },
+  {
+    name: '緣結食堂蕎麥麵 なみ満｜縁結び食堂 蕎麦 なみ満',
+    zone: 'dazaifu',
+    tier: 'pocket',
+    type: '正餐',
+    detour: '順路+2分（參道巷內）',
+    queue: '需排30分',
+    tags: ['雨天室內'],
+    note: '親子丼與蕎麥麵，恬恬分食親子丼；週六11:00–15:00、受付至14:30、週三休',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E7%B8%81%E7%B5%90%E3%81%B3%E9%A3%9F%E5%A0%82%20%E8%95%8E%E9%BA%A6%20%E3%81%AA%E3%81%BF%E6%BA%80%20%E5%A4%AA%E5%AE%B0%E5%BA%9C'
+  },
+  {
+    name: '安武梅枝餅｜梅ヶ枝餅 やす武本店',
+    zone: 'dazaifu',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '同動線（表參道）',
+    queue: '短排<15分',
+    tags: ['可外帶'],
+    note: '現烤梅枝餅老舖，かさの家排太長時替代；8:30–18:00、不定休，不可刷卡可PayPay',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E3%83%B6%E6%9E%9D%E9%A4%85%20%E3%82%84%E3%81%99%E6%AD%A6%E6%9C%AC%E5%BA%97%20%E5%A4%AA%E5%AE%B0%E5%BA%9C'
+  },
+  {
+    name: '福屋明太茶泡飯｜味の明太子ふくや 太宰府店',
+    zone: 'dazaifu',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '同動線（表參道）',
+    queue: '短排<15分',
+    tags: ['可外帶', '雨天室內'],
+    note: '明太茶漬け外帶杯，大人吃、恬恬避辣；9:30–17:30、內用至16:30、無休',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E5%91%B3%E3%81%AE%E6%98%8E%E5%A4%AA%E5%AD%90%E3%81%B5%E3%81%8F%E3%82%84%20%E5%A4%AA%E5%AE%B0%E5%BA%9C%E5%BA%97%20%E5%A4%AA%E5%AE%B0%E5%BA%9C'
+  },
+  {
+    name: '梅園菓子處｜梅園菓子処',
+    zone: 'dazaifu',
+    tier: 'pocket',
+    type: '順路帶',
+    detour: '同動線（表參道、站步行3分）',
+    queue: '免排',
+    tags: ['可外帶'],
+    note: '皇室獻上寶滿山與うその餅伴手禮；10:00–17:00、週一休，只收現金',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E6%A2%85%E5%9C%92%E8%8F%93%E5%AD%90%E5%87%A6%20%E5%A4%AA%E5%AE%B0%E5%BA%9C'
+  },
+  {
+    name: '柳川椛島冰菓河馬冰棒｜椛島氷菓',
+    zone: 'dazaifu',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '順路+5分（柳川沖端下船周邊）',
+    queue: '免排',
+    tags: ['可外帶'],
+    note: '柳川自家果園冰棒與河馬燒；週六11:00–16:00、週三休，下船後先去',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E6%A4%9B%E5%B3%B6%E6%B0%B7%E8%8F%93%20%E6%9F%B3%E5%B7%9D'
+  },
+  {
+    name: '柳川御花立花邸｜柳川藩主立花邸 御花',
+    zone: 'dazaifu',
+    tier: 'pocket',
+    type: '景點',
+    detour: '順路+3分（柳川沖端）',
+    queue: '免排',
+    tags: ['推車可', '雨天室內'],
+    note: '松濤園與大廣間見學；10:00–16:00、入園大人¥1,200，下船後約1小時可逛',
+    maps_url: 'https://www.google.co.jp/maps/place/%E5%BE%A1%E8%8A%B1/@33.1544768,130.396844,450a,35y,39.35t/data=!3m1!1e3!4m5!3m4!1s0x35404caf0d40526d:0x5797d9bc70b048e3!8m2!3d33.1580502!4d130.3983138'
+  },
+  {
+    name: '福岡市美術館｜福岡市美術館',
+    zone: 'ohori',
+    tier: 'strict',
+    type: '景點',
+    detour: '同動線（大濠公園內）',
+    queue: '免排',
+    tags: ['推車可', '雨天室內'],
+    note: '2F兒童空間森のたね＋授乳室；9:30–17:30、週一休、中學生以下免費',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%B8%82%E7%BE%8E%E8%A1%93%E9%A4%A8%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '大濠公園日本庭園｜大濠公園日本庭園',
+    zone: 'ohori',
+    tier: 'strict',
+    type: '景點',
+    detour: '順路+3分（美術館旁）',
+    queue: '免排',
+    tags: [],
+    note: '池泉回遊庭園，6歲以下免費；9:00–17:00、週一休、部分石段推車需抱',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%E6%97%A5%E6%9C%AC%E5%BA%AD%E5%9C%92%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: 'Royal Garden Cafe大濠公園｜ロイヤルガーデンカフェ大濠公園',
+    zone: 'ohori',
+    tier: 'pocket',
+    type: '正餐',
+    detour: '同動線（公園湖畔）',
+    queue: '短排<15分',
+    tags: ['推車可', '雨天室內'],
+    note: '湖畔玻璃屋早午餐，週日9:00開、年中無休、可訂位避開午尖峰',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%83%AD%E3%82%A4%E3%83%A4%E3%83%AB%E3%82%AC%E3%83%BC%E3%83%87%E3%83%B3%E3%82%AB%E3%83%95%E3%82%A7%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '星巴克福岡大濠公園店｜スターバックス コーヒー 福岡大濠公園店',
+    zone: 'ohori',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '同動線（公園內）',
+    queue: '需排30分',
+    tags: ['可外帶'],
+    note: '湖景概念店，週日常排隊找位難；7:00–21:00，建議外帶湖邊喝',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%90%E3%83%83%E3%82%AF%E3%82%B9%20%E3%82%B3%E3%83%BC%E3%83%92%E3%83%BC%20%E7%A6%8F%E5%B2%A1%E5%A4%A7%E6%BF%A0%E5%85%AC%E5%9C%92%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '福岡城歷史探訪館｜福岡城むかし探訪館',
+    zone: 'ohori',
+    tier: 'pocket',
+    type: '景點',
+    detour: '順路+3分（福岡城跡動線內）',
+    queue: '免排',
+    tags: ['推車可', '雨天室內'],
+    note: '免費小資料館有模型影片可休息；9:00–17:00、僅年末年始休',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%B2%A1%E5%9F%8E%E3%82%80%E3%81%8B%E3%81%97%E6%8E%A2%E8%A8%AA%E9%A4%A8%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '久留米拉麵清陽軒LaLaport福岡店｜久留米ラーメン清陽軒 ららぽーと福岡店',
+    zone: 'lalaport',
+    tier: 'pocket',
+    type: '正餐',
+    detour: '同動線（3F美食街）',
+    queue: '短排<15分',
+    tags: ['推車可', '雨天室內'],
+    note: '久留米豚骨＋兒童餐，美食街；11:00–21:30、週二有開、可刷卡',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E4%B9%85%E7%95%99%E7%B1%B3%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E6%B8%85%E9%99%BD%E8%BB%92%20%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8%E7%A6%8F%E5%B2%A1%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '倉式咖啡LaLaport福岡店｜倉式珈琲店 ららぽーと福岡店',
+    zone: 'lalaport',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '同動線（2F）',
+    queue: '短排<15分',
+    tags: ['推車可', '雨天室內'],
+    note: '虹吸咖啡＋法式吐司早餐；10:00–21:00、週二有開、71席寬敞',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E5%80%89%E5%BC%8F%E7%8F%88%E7%90%B2%E5%BA%97%20%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8%E7%A6%8F%E5%B2%A1%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: 'Moff動物咖啡LaLaport福岡店｜Moff animal cafe ららぽーと福岡店',
+    zone: 'lalaport',
+    tier: 'pocket',
+    type: '景點',
+    detour: '同動線（4F）',
+    queue: '免排',
+    tags: ['雨天室內'],
+    note: '摸水豚餵樹懶，3歲以下免費；10:00–20:00、週二有開、飲料吧另計',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=Moff%20animal%20cafe%20%E3%82%89%E3%82%89%E3%81%BD%E3%83%BC%E3%81%A8%E7%A6%8F%E5%B2%A1%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '一慶牛腸鍋春吉本店｜もつ鍋 一慶 春吉本店',
+    zone: 'tenjin',
+    tier: 'strict',
+    type: '正餐',
+    detour: '飯店步行約8分',
+    queue: '免排',
+    tags: ['雨天室內'],
+    note: '元祖炙り牛腸鍋，幼兒吃高麗菜豆腐ちゃんぽん麵；15:00–翌1:00，須先訂位',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E3%82%82%E3%81%A4%E9%8D%8B%20%E4%B8%80%E6%85%B6%20%E6%98%A5%E5%90%89%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '福太郎天神TERRA店｜福太郎 天神テルラ店',
+    zone: 'tenjin',
+    tier: 'pocket',
+    type: '順路帶',
+    detour: '飯店步行約4分',
+    queue: '免排',
+    tags: ['可外帶', '雨天室內'],
+    note: 'めんべい伴手禮直營店，幼兒選美乃滋味；10:00–19:00白天順路買',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E7%A6%8F%E5%A4%AA%E9%83%8E%20%E5%A4%A9%E7%A5%9E%E3%83%86%E3%83%AB%E3%83%A9%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '博多華味鳥天神店｜水たき料亭 博多華味鳥 天神店',
+    zone: 'tenjin',
+    tier: 'pocket',
+    type: '正餐',
+    detour: '飯店步行約10分',
+    queue: '免排',
+    tags: ['推車可', '雨天室內'],
+    note: '水炊き雞鍋清淡適合幼兒，個室可推車；週四至六17–23時、週日至22時',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E6%B0%B4%E3%81%9F%E3%81%8D%E6%96%99%E4%BA%AD%20%E5%8D%9A%E5%A4%9A%E8%8F%AF%E5%91%B3%E9%B3%A5%20%E5%A4%A9%E7%A5%9E%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  },
+  {
+    name: '味之正福｜味の正福 アクロス店',
+    zone: 'tenjin',
+    tier: 'pocket',
+    type: '正餐',
+    detour: '飯店步行約11分',
+    queue: '短排<15分',
+    tags: ['可外帶', '雨天室內'],
+    note: '銀鱈味噌魚定食，幼兒可分食；週四公休，週五至20時、六日至19:30入店',
+    maps_url: 'https://www.google.com/maps/dir/?api=1&destination=33.59145420,130.40243540'
+  },
+  {
+    name: '博多達摩總本店｜博多だるま 総本店',
+    zone: 'tenjin',
+    tier: 'pocket',
+    type: '小吃',
+    detour: '飯店步行約13分',
+    queue: '需排30分',
+    tags: ['雨天室內'],
+    note: '濃厚豚骨拉麵宵夜，幼兒分食炒飯；10:00–翌3:00，現金或PayPay',
+    maps_url: 'https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E3%81%A0%E3%82%8B%E3%81%BE%20%E7%B7%8F%E6%9C%AC%E5%BA%97%20%E7%A6%8F%E5%B2%A1'
+  }
+];
+
+window.POCKET_VERIFIED_AT = POCKET_VERIFIED_AT;
+window.POCKET_OPTIONS_DB = POCKET_OPTIONS_DB;
+
+var DEFAULT_LIMIT = 4;
+var pocketStates = {};
+
+function esc(s) {
+  return String(s || '').replace(/[&<>"']/g, function(c) {
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+
+function filterItems(baseItems, st) {
+  return baseItems.filter(function(item) {
+    if (st.zone && st.zone !== 'all' && item.zone !== st.zone) return false;
+    if (st.type && st.type !== 'all' && item.type !== st.type) return false;
+    if (st.cond && st.cond !== 'all') {
+      if (st.cond === 'fast') {
+        if (item.queue !== '免排' && item.queue !== '短排<15分') return false;
+      } else if (item.tags.indexOf(st.cond) === -1) {
+        return false;
+      }
+    }
+    return true;
+  }).sort(function(a, b) {
+    return (a.tier === 'strict' ? 0 : 1) - (b.tier === 'strict' ? 0 : 1);
+  });
+}
+
+function shortDetour(s) {
+  s = String(s || '');
+  // 括號內的長路線說明不塞進卡片第 2 行，避免 360/390px 被 nowrap 撐出卡片；資料本身保留完整 detour
+  if (s.length > 16) s = s.replace(/（.*$/, '').trim() || s;
+  return s;
+}
+
+function cardHtml(item, showZoneChip) {
+  var parts = item.name.split('｜');
+  var zh = parts[0] || item.name;
+  var jp = parts[1] || '';
+  var badgeCls = item.tier === 'strict' ? 'strict' : 'pocket';
+  var badgeTxt = item.tier === 'strict' ? '嚴選' : '口袋';
+  var tagsHtml = item.tags.slice(0, 2).map(function(t) {
+    return '<span class="pocket-tag">' + esc(t) + '</span>';
+  }).join('');
+  var zoneHtml = showZoneChip ? '<span class="pocket-zone-chip">' + esc(POCKET_ZONES[item.zone] || item.zone) + '</span>' : '';
+  return '<article class="pocket-card">' +
+    '<div class="pocket-row1">' +
+      '<div class="pocket-name"><span class="pocket-name-zh">' + esc(zh) + '</span>' +
+      (jp ? '<span class="pocket-name-jp">' + esc(jp) + '</span>' : '') + '</div>' +
+      '<span class="pocket-badge ' + badgeCls + '">' + badgeTxt + '</span>' +
+    '</div>' +
+    '<div class="pocket-row2">' +
+      '<span class="pocket-meta">' + esc(item.type) + '｜' + esc(shortDetour(item.detour)) + '｜' + esc(item.queue) + '</span>' +
+      zoneHtml + tagsHtml +
+    '</div>' +
+    '<div class="pocket-row3">' +
+      '<p class="pocket-note">' + esc(item.note) + '</p>' +
+      '<a class="pocket-nav-btn" href="' + esc(item.maps_url) + '" target="_blank" rel="noopener noreferrer" aria-label="導航至' + esc(zh) + '">導航</a>' +
+    '</div>' +
+  '</article>';
+}
+
+function renderPocketContent(container, key, baseItems, opts) {
+  if (!pocketStates[key]) {
+    pocketStates[key] = { zone: 'all', type: 'all', cond: 'all', expanded: false };
+  }
+  var st = pocketStates[key];
+  var filtered = filterItems(baseItems, st);
+  var strictOnly = filtered.filter(function(x) { return x.tier === 'strict'; });
+  var visible;
+  if (st.expanded) {
+    visible = filtered;
+  } else {
+    visible = (strictOnly.length > 0 ? strictOnly : filtered).slice(0, DEFAULT_LIMIT);
+  }
+  var remaining = filtered.length - visible.length;
+
+  var statusEl = container.querySelector('.pocket-status');
+  if (statusEl) {
+    statusEl.textContent = '符合條件 ' + filtered.length + ' 筆' +
+      (remaining > 0 ? '（先顯示前 ' + visible.length + ' 筆嚴選）' : '');
+  }
+
+  var listEl = container.querySelector('.pocket-list');
+  if (listEl) {
+    if (visible.length === 0) {
+      listEl.innerHTML = '<div class="pocket-empty">目前篩選條件沒有符合的地點，可切回「全部」查看。</div>';
+    } else {
+      listEl.innerHTML = visible.map(function(item) {
+        return cardHtml(item, opts.showZoneChip);
+      }).join('');
+    }
+  }
+
+  var moreWrap = container.querySelector('.pocket-more-wrap');
+  if (moreWrap) {
+    if (remaining > 0) {
+      moreWrap.innerHTML = '<button type="button" class="pocket-more-btn" data-pocket-toggle="1">展開其餘 ' + remaining + ' 個口袋名單</button>';
+    } else if (st.expanded && filtered.length > DEFAULT_LIMIT) {
+      moreWrap.innerHTML = '<button type="button" class="pocket-more-btn" data-pocket-toggle="1">收合部分口袋名單</button>';
+    } else {
+      moreWrap.innerHTML = '';
+    }
+  }
+}
+
+function buildFilterBar(key, baseItems, opts) {
+  var st = pocketStates[key] || { zone: 'all', type: 'all', cond: 'all', expanded: false };
+  pocketStates[key] = st;
+
+  var bar = document.createElement('div');
+  bar.className = 'pocket-filters ' + (opts.withZone ? 'cols-3' : 'cols-2');
+
+  function makeSelect(kind, ariaLabel, options, curVal) {
+    var wrap = document.createElement('div');
+    wrap.className = 'pocket-select-wrap';
+    var sel = document.createElement('select');
+    sel.setAttribute('aria-label', ariaLabel);
+    sel.dataset.pocketFilter = kind;
+    sel.dataset.pocketKey = key;
+    options.forEach(function(o) {
+      var opt = document.createElement('option');
+      opt.value = o.value;
+      opt.textContent = o.label;
+      if (o.value === curVal) opt.selected = true;
+      sel.appendChild(opt);
+    });
+    wrap.appendChild(sel);
+    return wrap;
+  }
+
+  if (opts.withZone) {
+    var zoneOpts = [{ value: 'all', label: '全部區域（' + baseItems.length + '）' }];
+    Object.keys(POCKET_ZONES).forEach(function(zk) {
+      var cnt = baseItems.filter(function(x) { return x.zone === zk; }).length;
+      if (cnt > 0) zoneOpts.push({ value: zk, label: POCKET_ZONES[zk] + '（' + cnt + '）' });
+    });
+    bar.appendChild(makeSelect('zone', '篩選區域', zoneOpts, st.zone));
+  }
+
+  var typeOpts = [
+    { value: 'all', label: '全部類型' },
+    { value: '小吃', label: '小吃' },
+    { value: '順路帶', label: '順路帶' },
+    { value: '正餐', label: '正餐' },
+    { value: '景點', label: '景點' }
+  ];
+  bar.appendChild(makeSelect('type', '篩選類型', typeOpts, st.type));
+
+  var condOpts = [
+    { value: 'all', label: '全部條件' },
+    { value: 'fast', label: '免排・短排' },
+    { value: '推車可', label: '推車可' },
+    { value: '可外帶', label: '可外帶' },
+    { value: '雨天室內', label: '雨天室內' }
+  ];
+  bar.appendChild(makeSelect('cond', '篩選條件', condOpts, st.cond));
+
+  return bar;
+}
+
+function attachPocketEvents(container, key, baseItems, opts) {
+  container.addEventListener('change', function(e) {
+    var sel = e.target.closest('select[data-pocket-filter]');
+    if (!sel) return;
+    var kind = sel.dataset.pocketFilter;
+    pocketStates[key][kind] = sel.value;
+    pocketStates[key].expanded = false;
+    renderPocketContent(container, key, baseItems, opts);
+  });
+  container.addEventListener('click', function(e) {
+    var btn = e.target.closest('button[data-pocket-toggle]');
+    if (!btn) return;
+    pocketStates[key].expanded = !pocketStates[key].expanded;
+    renderPocketContent(container, key, baseItems, opts);
+  });
+}
+
+function mountDailyPocket() {
+  var body = document.getElementById('plan-body');
+  if (!body) return;
+  var day = body.dataset.day;
+  var existing = body.querySelector('details.pocket-drawer');
+  if (existing && existing.dataset.pocketDay === day) return;
+  if (existing) existing.remove();
+
+  var zones = DAY_TO_ZONES[day];
+  if (!zones || !zones.length) return;
+  var baseItems = POCKET_OPTIONS_DB.filter(function(x) { return zones.indexOf(x.zone) !== -1; });
+  if (!baseItems.length) return;
+  // 本區排前面、天神飯店周邊排後面
+  baseItems.sort(function(a, b) {
+    return zones.indexOf(a.zone) - zones.indexOf(b.zone);
+  });
+
+  var key = 'day-' + day;
+  var drawer = document.createElement('details');
+  drawer.className = 'pocket-drawer';
+  drawer.dataset.pocketDay = day;
+
+  var summary = document.createElement('summary');
+  summary.innerHTML =
+    '<span class="pocket-sum-title">這區口袋名單<span class="pocket-sum-count">' + baseItems.length + ' 個選擇</span></span>' +
+    '<span class="pocket-sum-arr" aria-hidden="true"></span>';
+  drawer.appendChild(summary);
+
+  var inner = document.createElement('div');
+  inner.className = 'pocket-drawer-body';
+  var opts = { withZone: false, showZoneChip: zones.length > 1 };
+  inner.appendChild(buildFilterBar(key, baseItems, opts));
+
+  var status = document.createElement('p');
+  status.className = 'pocket-status';
+  inner.appendChild(status);
+
+  var list = document.createElement('div');
+  list.className = 'pocket-list';
+  inner.appendChild(list);
+
+  var moreWrap = document.createElement('div');
+  moreWrap.className = 'pocket-more-wrap';
+  inner.appendChild(moreWrap);
+
+  var foot = document.createElement('p');
+  foot.className = 'pocket-footnote';
+  foot.textContent = '查證於 2026-12，現場以 Google 地圖即時營業為準';
+  inner.appendChild(foot);
+
+  drawer.appendChild(inner);
+  attachPocketEvents(inner, key, baseItems, opts);
+  renderPocketContent(inner, key, baseItems, opts);
+
+  // 放在時間軸（與快捷按鈕）最下方、其餘折疊列之前，確保第一屏時間軸位置完全不變
+  var firstFold = body.querySelector(':scope > details.min-fold');
+  if (firstFold) {
+    body.insertBefore(drawer, firstFold);
+  } else {
+    body.appendChild(drawer);
+  }
+}
+
+function mountFoodPocket() {
+  var tab = document.getElementById('tab-list');
+  if (!tab) return;
+  var onPill = tab.querySelector('.sub-pill.on');
+  var sub = onPill ? onPill.dataset.sub : null;
+  var content = tab.querySelector('.v7-list-content');
+  if (!content) return;
+
+  var existing = content.querySelector('#pocket-food-section');
+  if (sub !== 'food') {
+    if (existing) existing.remove();
+    return;
+  }
+  if (existing) return;
+
+  var key = 'all-food';
+  var sec = document.createElement('section');
+  sec.className = 'pocket-food-section';
+  sec.id = 'pocket-food-section';
+
+  var head = document.createElement('div');
+  head.className = 'pocket-food-head';
+  head.innerHTML = '<h2>全趟口袋名單</h2><span class="pocket-food-sub">共 ' + POCKET_OPTIONS_DB.length + ' 筆（' + POCKET_OPTIONS_DB.filter(function(x){ return x.tier === 'strict'; }).length + ' 嚴選＋' + POCKET_OPTIONS_DB.filter(function(x){ return x.tier === 'pocket'; }).length + ' 口袋）</span>';
+  sec.appendChild(head);
+
+  var opts = { withZone: true, showZoneChip: true };
+  sec.appendChild(buildFilterBar(key, POCKET_OPTIONS_DB, opts));
+
+  var status = document.createElement('p');
+  status.className = 'pocket-status';
+  sec.appendChild(status);
+
+  var list = document.createElement('div');
+  list.className = 'pocket-list';
+  sec.appendChild(list);
+
+  var moreWrap = document.createElement('div');
+  moreWrap.className = 'pocket-more-wrap';
+  sec.appendChild(moreWrap);
+
+  var foot = document.createElement('p');
+  foot.className = 'pocket-footnote';
+  foot.textContent = '查證於 2026-12，現場以 Google 地圖即時營業為準';
+  sec.appendChild(foot);
+
+  attachPocketEvents(sec, key, POCKET_OPTIONS_DB, opts);
+  renderPocketContent(sec, key, POCKET_OPTIONS_DB, opts);
+
+  content.insertBefore(sec, content.firstChild);
+}
+
+function syncAll() {
+  try { mountDailyPocket(); } catch (e) { console.error('[pocket] daily:', e); }
+  try { mountFoodPocket(); } catch (e) { console.error('[pocket] food:', e); }
+}
+
+if (typeof window.renderPlan === 'function') {
+  var _prevRP = window.renderPlan;
+  window.renderPlan = function() {
+    var r = _prevRP.apply(this, arguments);
+    setTimeout(mountDailyPocket, 0);
+    return r;
+  };
+}
+if (typeof window.renderList === 'function') {
+  var _prevRL = window.renderList;
+  window.renderList = function() {
+    var r = _prevRL.apply(this, arguments);
+    setTimeout(mountFoodPocket, 0);
+    return r;
+  };
+}
+
+var _moTimer = 0;
+function scheduleSync() {
+  if (_moTimer) return;
+  _moTimer = setTimeout(function() { _moTimer = 0; syncAll(); }, 20);
+}
+var tabListEl = document.getElementById('tab-list');
+if (tabListEl) {
+  new MutationObserver(scheduleSync).observe(tabListEl, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
+}
+var planBodyEl = document.getElementById('plan-body');
+if (planBodyEl) {
+  new MutationObserver(scheduleSync).observe(planBodyEl, { childList: true });
+}
+var _eatOpenedOnce = false;
+var eatBtn = document.querySelector('.bot-nav .bot-tab[data-min="eat"]');
+if (eatBtn) {
+  eatBtn.addEventListener('click', function() {
+    if (!_eatOpenedOnce) {
+      _eatOpenedOnce = true;
+      setTimeout(function() {
+        var foodBtn = document.querySelector('#tab-list .min-seg button[data-min-sub="food"]');
+        if (foodBtn && !foodBtn.classList.contains('on')) foodBtn.click();
+        setTimeout(syncAll, 30);
+      }, 25);
+    }
+  });
+}
+document.addEventListener('click', function() {
+  setTimeout(syncAll, 10);
+  setTimeout(syncAll, 80);
+});
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', function() { setTimeout(syncAll, 30); });
+} else {
+  setTimeout(syncAll, 30);
+}
+})();
+</script>
+
 </body>
 </html>
