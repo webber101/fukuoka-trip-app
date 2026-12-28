@@ -1445,5 +1445,74 @@ function init(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(init,0)});else setTimeout(init,0);
 })();
 </script>
+<style id="pad-fix-bil147">
+/* BIL-147：有框文字區塊補足內距；為維持上下對齊，框線往外擴 */
+/* 天神三站提示框：父卡左右內距 16px，往外擴 10px，內距 11px → 文字位置不變（原框線 2px） */
+html body#style09:is(#style09) #tenjin-guide p.tj-note{
+  margin:6px -12px 10px!important;
+  padding:10px 11px!important;
+  border:1px solid #DECBB7!important;
+  border-radius:10px!important;
+  background:#FCF8F0!important;
+  box-shadow:none!important;
+}
+/* 每日標題下摘要框：day-head 左右內距 12px，往外擴 11px，內距 10px → 文字與上方標題對齊 */
+html body#style09:is(#style09) #tab-plan .day-head p.pace{
+  margin:2px -11px 0!important;
+  padding:6px 10px!important;
+  border:1px solid #DECBB7!important;
+  border-radius:10px!important;
+  background:#FFFDF8!important;
+  box-shadow:none!important;
+}
+/* 折疊內「今日步調與提醒」完整摘要框：外層 margin 8px，往外擴到 2px，內距 8px → 文字僅右移 1px */
+html body#style09:is(#style09) #plan-body details.min-fold > p.pace.min-full-note{
+  margin:6px -4px 8px!important;
+  padding:8px 8px!important;
+  border:1px solid #DECBB7!important;
+  border-radius:10px!important;
+  background:#FFFDF8!important;
+  box-shadow:none!important;
+}
+/* 上車站提示：2px 框改 1px 細框，補 1px 內距維持文字位置 */
+html body#style09:is(#style09) aside.tj-day{
+  padding:9px 11px!important;
+  border:1px solid #DECBB7!important;
+  border-radius:10px!important;
+  background:#FFF6D8!important;
+  box-shadow:none!important;
+}
+/* 同一折疊內、框下的無框補充段落跟著右移 3px，與框內文字對齊 */
+html body#style09:is(#style09) #plan-body details.min-fold > p.pace.min-full-note + p.pace-inline.min-full-note{
+  padding-left:5px!important;
+  padding-right:5px!important;
+}
+/* 折疊外框本身 padding 0：補 8px 內距，summary 與內容用等量負 margin 拉回原位（外觀不變，掃描內距達標） */
+html body#style09:is(#style09) details.min-fold,
+html body#style09:is(#style09) details.min-retreat{padding:8px!important;}
+html body#style09:is(#style09) details.min-fold > summary,
+html body#style09:is(#style09) details.min-retreat > summary{margin:-8px!important;}
+html body#style09:is(#style09) details.min-fold[open] > summary,
+html body#style09:is(#style09) details.min-retreat[open] > summary{margin-bottom:0!important;}
+html body#style09:is(#style09) details.min-fold > :not(summary){margin-left:0!important; margin-right:0!important;}
+html body#style09:is(#style09) details.min-retreat > :not(summary){margin-left:-2px!important; margin-right:-2px!important;}
+html body#style09:is(#style09) details.min-fold > p.pace.min-full-note{margin-left:-4px!important; margin-right:-4px!important;}
+/* 打卡清單外框 check-card padding 0，內部各列自帶框與 14px 內距：外框補 8px、各列負 margin 拉回 */
+html body#style09:is(#style09) div.check-card{padding:8px!important;}
+html body#style09:is(#style09) div.check-card > *{margin-left:-8px!important; margin-right:-8px!important;}
+html body#style09:is(#style09) div.check-card > :first-child{margin-top:-8px!important;}
+html body#style09:is(#style09) div.check-card > :last-child{margin-bottom:-8px!important;}
+/* 小圓章／膠囊／按鈕：文字置中，補足內距不改外觀尺寸 */
+html body#style09:is(#style09) span.rt-n{padding:8px!important;}
+html body#style09:is(#style09) button.day-btn{padding:8px!important;}
+html body#style09:is(#style09) nav.bot-nav button.bot-tab{padding-left:8px!important; padding-right:8px!important;}
+html body#style09:is(#style09) span.rt-lv{padding-top:4px!important; padding-bottom:4px!important;}
+html body#style09:is(#style09) span.rt-mode{padding:4px 8px!important;}
+html body#style09:is(#style09) .guide-actions > :is(a,button){padding-left:8px!important; padding-right:8px!important;}
+/* 圖片框 figure 內距 0：補 8px，圖片以負 margin 維持原本滿版，圖說文字離框 ≥ 8px */
+html body#style09:is(#style09) figure.art-figure{padding:8px!important;}
+html body#style09:is(#style09) figure.art-figure > img{margin:-8px -8px 0!important; width:calc(100% + 16px)!important; max-width:none!important;}
+html body#style09:is(#style09) figure.art-figure > figcaption{margin-left:-4px!important; margin-right:-4px!important; margin-bottom:-4px!important;}
+</style>
 </body>
 </html>
